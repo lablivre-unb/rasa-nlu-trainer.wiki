@@ -1,5 +1,5 @@
 
-A arquitetura geral da plataforma BotFlow desenvolvido pelo Laboratório é mostrado na figura abaixo. Desenvolvido com a Licença AGPL3.
+Arquitetura geral da plataforma BotFlow desenvolvido pelo Laboratório é mostrado na figura abaixo. Desenvolvido com a Licença AGPL3.
 
 **FrontEnd:** JavaScript utilizando o Framework React.JS
 
@@ -62,12 +62,13 @@ Repositório dedicado ao desenvolvimento do Backend da Plataforma por meio da im
 
 ### Estrutura de Pastas
 #### Server
+Pasta responsável pela subdivisão de pastas referentes a configuração e criação de endpoints na API assim como configurações do banco de dados da plataforma.
 
 - Config
 
-- Controllers
+- Controllers: Sub-pasta de arquivos referente a criação dos endpoints da API
 
-- Models
+- Models: Sub-pasta de arquivos referentes a comunicação da API NodeJs com o banco de dados MongoDB por meio da biblioteca 'mongoose'
 
 - Private
 
