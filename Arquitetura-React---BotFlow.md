@@ -20,7 +20,7 @@ Tecnologias utilizadas para implementação:
 
 **Git:** Ferramenta de versionamento que será usada em conjunto com o GitHub para salvar os dados do decorrer do projeto, possibilitando a hospedagem e a geração de backups do mesmo.
 
-## Estruturas BotFlow
+## Estrutura BotFlow
 
 ### Estrutura de Pastas
 
