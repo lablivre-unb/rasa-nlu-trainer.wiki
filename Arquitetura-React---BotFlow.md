@@ -1,1 +1,77 @@
-...
+# Arquitetura BotFLow
+
+A arquitetura geral da plataforma BotFlow desenvolvido pelo Laboratório é mostrado na figura abaixo. Desenvolvido com a Licença AGPL3.
+
+**FrontEnd:** JavaScript utilizando o Framework React.JS
+
+**BackEnd:** NodeJs(JavaScript)
+
+**Banco de Dados:** MongoDB
+
+## Tecnologias
+
+Tecnologias utilizadas para implementação:
+
+**Docker:** Ferramenta para gerar um ambiente isolado e construído especificamente para a equipe que será utilizado para facilitar o desenvolvimento do projeto.
+
+**Rect.JS:** Biblioteca JavaScript do Facebook para construir interfaces de usuário.
+
+**NodeJs:**  Interpretador com código aberto, de código JavaScript de modo assíncrono e orientado a eventos, focado em migrar a programação do Javascript do lado do cliente para os servidores
+
+**Git:** Ferramenta de versionamento que será usada em conjunto com o GitHub para salvar os dados do decorrer do projeto, possibilitando a hospedagem e a geração de backups do mesmo.
+
+## Estruturas BotFlow
+
+### Estrutura de Pastas
+
+#### Components: 
+Pasta no qual esta localizado os arquivos referentes a criação de componentes, no qual criamos e separamos os components por módulo/funcionalidade. A nomeação do componente se dá a partir do nomeação dada a classe responsável por definir o componente.
+    - Componentes são como funções JavaScript que aceitam entradas arbitrárias (chamadas “props”) e retornam elementos que descrevem o que deve aparecer na tela.
+    - Props: Objeto do Componente a ser renderizado.
+
+#### Pages: 
+
+#### Services: 
+Pasta no qual contém os arquivos responsáveis pela configuração da API
+
+#### State:
+Pasta responsável pelo gerenciamento de arquivos que apresentão o conceito de estado e ciclo de vida de um componente React. Nesta pasta estão presentes os arquivos de:
+
+- action.js: Responsável pela ações a serem realizadas na aplicação ou seja por solicitar algo para um reducer. Devem ser funções puras(apenas enviar dados ao reducer). Neste arquivo são criadas as funções referentes as ações a serem exercidas na plataforma como: (Criar, editar, deletar...)
+
+- reducer.js: Arquivo encarregado de lidar com todas as ações como por exemplo quando um componente solicita alteração de algum dado da store.
+
+- store.js: Arquivo responsaǘel pelo conjunto de estados da aplicação ou seja o centro de informações no qual possui disponibilidade para receber e entregar exatamente o que o componente requisita. Store é um objeto que possui todos os estados do componente.
+        
+#### Styles
+#### Utils
+
+### Arquivos
+
+- App.js: 
+
+- index.js: Arquivo no qual é chamado a biblioteca ReactDom responsável pela implementação do VirtualDom e renderização da página.
+
+- index.css: Arquivo css responsável por carregar os estilos dos componentes
+
+- routes.js: Arquivo responsável pela criação do componente que será responsável por chamar a tela que será renderizada ou seja responsável pela navegação nas telas da plataforma.
+
+
+
+## Estrutura BotFlow - API
+
+### Estrutura de Pastas
+#### Server
+
+- Config
+
+- Controllers
+
+- Models
+
+- Private
+
+- Routes
+
+### Arquivos
+app.js
