@@ -1,4 +1,3 @@
-# Arquitetura BotFLow
 
 A arquitetura geral da plataforma BotFlow desenvolvido pelo Laboratório é mostrado na figura abaixo. Desenvolvido com a Licença AGPL3.
 
