@@ -64,15 +64,15 @@ Repositório dedicado ao desenvolvimento do Backend da Plataforma por meio da im
 #### Server
 Pasta responsável pela subdivisão de pastas referentes a configuração e criação de endpoints na API assim como configurações do banco de dados da plataforma.
 
-- Config
+- Config: Sub-pasta responsável pelos arquivos de gerenciamento do banco de dados e login
 
-- Controllers: Sub-pasta de arquivos referente a criação dos endpoints da API
+- Controllers: Sub-pasta de arquivos referente a criação assincronas das funções referentes aos endpoints da API.
 
-- Models: Sub-pasta de arquivos referentes a comunicação da API NodeJs com o banco de dados MongoDB por meio da biblioteca 'mongoose'
+- Models: Sub-pasta de arquivos referentes a criação do modelo de comunicação da API NodeJs com o banco de dados MongoDB por meio da biblioteca 'mongoose'.
 
-- Private
+- Private: Sub-pasta referente ao gerenciamento de chaves para autenticação de login dentro do projeto
 
-- Routes
+- Routes: Sub-pasta de arquivos referente a documentação dos endpoints da API
 
 ### Arquivos
-app.js
+app.js:
