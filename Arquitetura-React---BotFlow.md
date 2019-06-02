@@ -20,7 +20,10 @@ Tecnologias utilizadas para implementação:
 
 **Git:** Ferramenta de versionamento que será usada em conjunto com o GitHub para salvar os dados do decorrer do projeto, possibilitando a hospedagem e a geração de backups do mesmo.
 
+----------------------------------------------------------------------------------------------
+
 ## Estrutura BotFlow
+Repositório dedicado ao desenvolvimento do FrontEnd da Plataforma em React.Js
 
 ### Estrutura de Pastas
 
@@ -29,7 +32,7 @@ Pasta no qual esta localizado os arquivos referentes a criação de componentes,
     - Componentes são como funções JavaScript que aceitam entradas arbitrárias (chamadas “props”) e retornam elementos que descrevem o que deve aparecer na tela.
     - Props: Objeto do Componente a ser renderizado.
 
-#### Pages: 
+#### Pages:  ---------------------------------------------------------------------
 
 #### Services: 
 Pasta no qual contém os arquivos responsáveis pela configuração da API
@@ -42,23 +45,21 @@ Pasta responsável pelo gerenciamento de arquivos que apresentão o conceito de 
 - reducer.js: Arquivo encarregado de lidar com todas as ações como por exemplo quando um componente solicita alteração de algum dado da store.
 
 - store.js: Arquivo responsaǘel pelo conjunto de estados da aplicação ou seja o centro de informações no qual possui disponibilidade para receber e entregar exatamente o que o componente requisita. Store é um objeto que possui todos os estados do componente.
-        
-#### Styles
-#### Utils
 
 ### Arquivos
 
-- App.js: 
+- App.js: Arquivo responsável pela renderização da página HTML. Neste Arquivo é importado o arquivo de rotas e de estilo da página.
 
-- index.js: Arquivo no qual é chamado a biblioteca ReactDom responsável pela implementação do VirtualDom e renderização da página.
+- index.js: Arquivo no qual é chamado a biblioteca ReactDom responsável pela implementação do VirtualDom 
 
 - index.css: Arquivo css responsável por carregar os estilos dos componentes
 
 - routes.js: Arquivo responsável pela criação do componente que será responsável por chamar a tela que será renderizada ou seja responsável pela navegação nas telas da plataforma.
 
-
+-------------------------------------------------------------------------------------------------
 
 ## Estrutura BotFlow - API
+Repositório dedicado ao desenvolvimento do Backend da Plataforma por meio da implementação da API NodeJs e do banco de dados MongoDB
 
 ### Estrutura de Pastas
 #### Server
