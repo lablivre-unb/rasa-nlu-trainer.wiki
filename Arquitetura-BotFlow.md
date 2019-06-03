@@ -3,9 +3,9 @@ Arquitetura geral da plataforma BotFlow desenvolvido pelo Laboratório é mostra
 
 ![Diagrama BotFlow](https://i.imgur.com/eq3C0GG.png)
 
-**FrontEnd:** JavaScript utilizando o Framework React.JS
+**Client-Side:** JavaScript utilizando o Framework React.JS
 
-**BackEnd:** NodeJs(JavaScript)
+**Server-Side:** NodeJs(JavaScript)
 
 **Banco de Dados:** MongoDB
 
