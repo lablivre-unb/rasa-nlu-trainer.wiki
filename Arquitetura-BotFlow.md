@@ -33,7 +33,7 @@ Pasta no qual esta localizado os arquivos referentes a criação de componentes,
     
 - Props: Objeto do Componente a ser renderizado.
 
-#### Pages:  ---------------------------------------------------------------------
+#### Pages:  
 
 #### Services: 
 Pasta no qual contém os arquivos responsáveis pela configuração da API
@@ -77,4 +77,4 @@ Pasta responsável pela subdivisão de pastas referentes a configuração e cria
 - Routes: Sub-pasta de arquivos referente a documentação dos endpoints da API
 
 ### Arquivos
-app.js:
+- app.js: Arquivo responsável por receber e enviar as requisições da API.
