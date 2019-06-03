@@ -26,7 +26,7 @@ Tecnologias utilizadas para implementação:
 ## Estrutura BotFlow
 Repositório dedicado ao desenvolvimento do FrontEnd da Plataforma em React.Js
 
-### Estrutura de Pastas
+### Estrutura de Pastas BotFlow
 
 #### Components: 
 Pasta no qual esta localizado os arquivos referentes a criação de componentes, no qual criamos e separamos os components por módulo/funcionalidade. A nomeação do componente se dá a partir do nomeação dada a classe responsável por definir o componente.
@@ -49,7 +49,7 @@ Pasta responsável pelo gerenciamento de arquivos que apresentão o conceito de 
 
 - store.js: Arquivo responsaǘel pelo conjunto de estados da aplicação ou seja o centro de informações no qual possui disponibilidade para receber e entregar exatamente o que o componente requisita. Store é um objeto que possui todos os estados do componente.
 
-### Arquivos
+### Arquivos BotFlow
 
 - App.js: Arquivo responsável pela renderização da página HTML. Neste Arquivo é importado o arquivo de rotas e de estilo da página.
 
@@ -64,7 +64,7 @@ Pasta responsável pelo gerenciamento de arquivos que apresentão o conceito de 
 ## Estrutura BotFlow - API
 Repositório dedicado ao desenvolvimento do Backend da Plataforma por meio da implementação da API NodeJs e do banco de dados MongoDB
 
-### Estrutura de Pastas
+### Estrutura de Pastas BotFlow - API
 #### Server
 Pasta responsável pela subdivisão de pastas referentes a configuração e criação de endpoints na API assim como configurações do banco de dados da plataforma.
 
@@ -78,5 +78,5 @@ Pasta responsável pela subdivisão de pastas referentes a configuração e cria
 
 - Routes: Sub-pasta de arquivos referente a documentação dos endpoints da API
 
-### Arquivos
+### Arquivos BotFlow - API
 - app.js: Arquivo responsável por receber e enviar as requisições da API.
