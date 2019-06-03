@@ -1,7 +1,7 @@
 
 Arquitetura geral da plataforma BotFlow desenvolvido pelo Laboratório é mostrado na figura abaixo. Desenvolvido com a Licença AGPL3.
 
-![Diagrama](https://ibb.co/sCL0ZsF)
+![Diagrama](https://imgur.com/eq3C0GG)
 
 **FrontEnd:** JavaScript utilizando o Framework React.JS
 
