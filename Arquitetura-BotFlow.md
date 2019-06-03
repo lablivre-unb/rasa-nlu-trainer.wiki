@@ -28,8 +28,10 @@ Repositório dedicado ao desenvolvimento do FrontEnd da Plataforma em React.Js
 
 #### Components: 
 Pasta no qual esta localizado os arquivos referentes a criação de componentes, no qual criamos e separamos os components por módulo/funcionalidade. A nomeação do componente se dá a partir do nomeação dada a classe responsável por definir o componente.
-    - Componentes são como funções JavaScript que aceitam entradas arbitrárias (chamadas “props”) e retornam elementos que descrevem o que deve aparecer na tela.
-    - Props: Objeto do Componente a ser renderizado.
+
+- Componentes são como funções JavaScript que aceitam entradas arbitrárias (chamadas “props”) e retornam elementos que descrevem o que deve aparecer na tela.
+    
+- Props: Objeto do Componente a ser renderizado.
 
 #### Pages:  ---------------------------------------------------------------------
 
